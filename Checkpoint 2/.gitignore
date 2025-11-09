@@ -1,0 +1,8 @@
+node_modules/
+prisma/migrations
+prisma/seed.ts
+.env
+/src/generated/prisma
+package-lock.json
+cp.ts
+public/
